@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李景硕 - 个人主页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- 导航栏 -->
+<header>
+    <div class="wrap nav">
+        <div class="logo">李景硕 · 信息安全</div>
+        <nav>
+            <ul>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#courses">学习方向</a></li>
+                <li><a href="#stats">实践积累</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <!-- 首屏 Hero 增加show，页面打开直接显示 -->
+    <section class="hero reveal show">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>李景硕</h1>
+            <p class="hero-sub">信息安全方向，专注Web安全、网络攻防与前端开发</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn primary">关于我</a>
+                <a href="#contact" class="btn outline">联系我</a>
+            </div>
+        </div>
+    </section>
+    <!-- 关于我 -->
+    <section id="about" class="about reveal">
+        <div class="container">
+            <h2>关于我</h2>
+            <div class="about-text">
+                <p>郑州信息科技职业学院在读，主攻信息安全。熟悉Web应用安全、SQL注入、端口扫描、Wireshark流量分析、虚拟机环境实操；同时会原生HTML、CSS、JavaScript前端开发，喜欢动手做站点、调试漏洞，持续学习网络攻防相关技术。</p>
+            </div>
+        </div>
+    </section>
+    <!-- 我的课程/学习方向（改成截图样式卡片） -->
+    <section id="courses" class="courses reveal">
+        <div class="container">
+            <h2>学习方向</h2>
+            <div class="course-grid">
+                <article class="course-card">
+                    <div class="thumb thumb-1"></div>
+                    <div class="num">01</div>
+                    <h3>Web安全</h3>
+                    <p>学习SQL注入、登录认证漏洞、DVWA靶场实操，掌握常见Web漏洞原理与基础防御思路。</p>
+                </article>
+                <article class="course-card">
+                    <div class="thumb thumb-2"></div>
+                    <div class="num">02</div>
+                    <h3>网络测绘与流量分析</h3>
+                    <p>使用Nmap、子域名查找、Wireshark抓包分析，了解端口、协议、网络数据包基础。</p>
+                </article>
+                <article class="course-card">
+                    <div class="thumb thumb-3"></div>
+                    <div class="num">03</div>
+                    <h3>前端开发</h3>
+                    <p>原生HTML+CSS+JS开发静态网站、简单页面交互，独立完成页面布局与样式调整。</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- 数据统计 -->
+    <section id="stats" class="stats reveal">
+        <div class="container">
+            <h2>实践积累</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">靶场实验</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">静态页面</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">持续</div>
+                    <div class="stat-label">技术学习</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 联系方式 -->
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <h2>联系方式</h2>
+            <div class="contact-info">
+                <p>邮箱：liming@example.edu</p>
+                <p>院校：郑州信息科技职业学院</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>© 2026 李景硕 · 个人主页</p>
+        </div>
+    </footer>
+    <button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
+

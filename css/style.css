@@ -1,0 +1,301 @@
+html { scroll-behavior: smooth; }
+:root {
+    --navy: #0f2b4d;
+    --orange: #2380d6;
+    --ink: #222c3a;
+    --bg: #f7f9fc;
+}
+
+:root {
+    --navy: #0f2b4d;
+    --orange: #2380d6;
+    --ink: #222c3a;
+    --bg: #f7f9fc;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+body {
+    background-color: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+}
+.container {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+h2 {
+    font-size: 2rem;
+    color: var(--navy);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* ---------------------------------------------------------
+      1. 顶部导航
+--------------------------------------------------------- */
+header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(11, 42, 74, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.nav {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 62px;
+}
+.logo {
+    display: flex; align-items: center; gap: 9px;
+    color: #fff; font-weight: 800; font-size: 16px; letter-spacing: 0.02em;
+}
+/* 安全盾牌图标 */
+.logo-mark {
+    width: 26px; height: 26px;
+    border: 3px solid var(--orange);
+    border-radius: 4px 4px 50% 50%;
+    position: relative;
+}
+.logo-mark::after {
+    content: ""; position: absolute; inset: 5px;
+    border-radius: 2px 2px 50% 50%;
+    background: var(--orange); opacity: 0.65;
+}
+nav ul { display: flex; gap: 26px; list-style: none; }
+nav a {
+    color: rgba(255, 255, 255, 0.82); text-decoration: none;
+    font-size: 14px; padding: 4px 0; border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+nav a:hover { color: #fff; border-color: var(--orange); }
+
+/* Hero */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('img/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(15, 43, 77, 0.72);
+}
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 0 20px;
+}
+.hero h1 {
+    font-size: 3.4rem;
+    margin-bottom: 0.8rem;
+}
+.hero-sub {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.92;
+}
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.btn {
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.25s;
+}
+.btn.primary {
+    background-color: var(--orange);
+    color: white;
+}
+.btn.primary:hover {
+    background-color: #1a69b3;
+}
+.btn.outline {
+    border: 1px solid #fff;
+    color: white;
+}
+.btn.outline:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+/* 区块通用 */
+section {
+    padding: 80px 0;
+}
+/* 关于我 */
+.about-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.08rem;
+    color: var(--ink);
+}
+
+/* 课程卡片（带缩略图版本） */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.course-card {
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(15, 43, 77, 0.08);
+}
+.course-card .thumb {
+    aspect-ratio: 4 / 3;
+    background-size: cover;
+    background-position: center;
+}
+.thumb-1 {
+    background-image: url("../images/road1.jpg");
+}
+.thumb-2 {
+    background-image: url("../images/road2.jpg");
+}
+.thumb-3 {
+    background-image: url("../images/road3.jpg");
+}
+.course-card .num {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+.course-card h3,
+.course-card p {
+    padding: 0 16px;
+}
+.course-card h3 {
+    margin-top:16px;
+    color: var(--navy);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+.course-card p {
+    padding-bottom:20px;
+    color:#666;
+    font-size:14px;
+}
+
+/* 统计 */
+.stats {
+    background-color: var(--navy);
+    color: white;
+}
+.stats h2 {
+    color: white;
+}
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    text-align: center;
+}
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 6px;
+}
+.stat-label {
+    font-size: 1.05rem;
+    opacity: 0.88;
+}
+
+/* 联系 */
+.contact-info {
+    text-align: center;
+    font-size: 1.1rem;
+}
+.contact-info p {
+    margin-bottom: 10px;
+}
+/* 页脚 */
+footer {
+    background-color: #0a1c33;
+    color: #bbc8d8;
+    text-align: center;
+    padding: 24px 0;
+    font-size: 0.9rem;
+}
+
+/* 移动端 */
+@media (max-width:760px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    section {
+        padding: 56px 0;
+    }
+}
+/* ---------------------------------------------------------
+   返回顶部按钮（默认藏着，往下滚 400px 才出现）
+   说明：CSS 只负责"长什么样"，什么时候出现由 JS 决定（加 .show 类名）
+   --------------------------------------------------------- */
+   .to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 46px;
+    height: 46px;
+    border: 0;
+    border-radius: 50%;
+    font-size: 20px;
+    line-height: 1;
+    color: #fff;
+    background: var(--navy);
+    cursor: pointer;
+    z-index: 60;
+    box-shadow: 0 10px 24px rgba(11, 42, 74, 0.35);
+    /* 默认隐藏：透明 + 不可点 + 稍微下沉 */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: opacity 0.25s, transform 0.25s, visibility 0.25s;
+  }
+  .to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .to-top:hover { background: var(--orange); }
+  
